@@ -184,20 +184,3 @@ Everything lands in skipped.csv
 It runs very slowly
     If the images are in Dropbox, right-click the folder in Finder and choose
     "Make available offline" first, or copy them to the Desktop.
-
-
-=== WHAT TO KEEP FOR THE PAPER ================================================
-
-Deposit these alongside the manuscript:
-    1_make_sheet.py, 2_analyze.py, 3_score.py
-    samples.csv          (which image was which)
-    thresholds.csv       (the thresholds used)
-    run_parameters.json  (software versions and all settings)
-    results/per_soma.csv (lets anyone re-threshold independently)
-    environment.yml + pip_freeze_actual.txt (the software environment)
-
-For the methods section you need: Cellpose version (3.1.1.2), the models
-(cyto2 for somata, nuclei for DAPI), soma and nuclear diameter in microns,
-cellprob and flow thresholds, the snr threshold per marker, and how the
-threshold was chosen.
-===============================================================================

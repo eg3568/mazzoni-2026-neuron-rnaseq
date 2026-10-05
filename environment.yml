@@ -1,0 +1,18 @@
+name: neuron_quant
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - pandas=2.2.2
+  - matplotlib=3.8.4
+  - tifffile=2024.5.22
+  - scikit-image=0.22.0
+  - openpyxl=3.1.2
+  - pyqt=5.15.9
+  - pip:
+    - torch==2.3.1
+    - torchvision==0.18.1
+    - cellpose==3.1.1.2

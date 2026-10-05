@@ -1,0 +1,51 @@
+cellpose==3.1.1.2
+certifi @ file:///home/conda/feedstock_root/build_artifacts/certifi_1784717589373/work/certifi
+contourpy @ file:///Users/runner/miniforge3/conda-bld/contourpy_1744743163818/work
+cycler @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_cycler_1764466758/work
+et_xmlfile @ file:///home/conda/feedstock_root/build_artifacts/et_xmlfile_1733749653422/work
+fastremap==1.20.0
+filelock==4.0.8
+fill_voids==2.1.2
+fonttools @ file:///Users/runner/miniforge3/conda-bld/fonttools_1778770433390/work
+fsspec==2026.9.0
+imagecodecs @ file:///Users/runner/miniforge3/conda-bld/imagecodecs_1750866931973/work
+imageio @ file:///home/conda/feedstock_root/build_artifacts/imageio_1738273805233/work
+Jinja2==3.1.6
+kiwisolver @ file:///Users/runner/miniforge3/conda-bld/bld/rattler-build_kiwisolver_1787938605/work
+lazy-loader @ file:///home/conda/feedstock_root/build_artifacts/lazy-loader_1772817235966/work
+llvmlite==0.50.0
+MarkupSafe==3.0.3
+matplotlib @ file:///Users/runner/miniforge3/conda-bld/matplotlib-suite_1715976181223/work
+mpmath==1.3.0
+munkres==1.1.4
+natsort==8.4.0
+networkx @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_networkx_1731521053/work
+numba==0.68.0
+numpy==1.26.4
+opencv-python-headless==5.0.0.93
+openpyxl @ file:///Users/runner/miniforge3/conda-bld/openpyxl_1695464772305/work
+packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_1785888127/work
+pandas @ file:///Users/runner/miniforge3/conda-bld/pandas_1715897645859/work
+pillow @ file:///Users/runner/miniforge3/conda-bld/bld/rattler-build_pillow_1764033310/work
+ply @ file:///home/conda/feedstock_root/build_artifacts/ply_1733239724146/work
+pyparsing @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pyparsing_1769003998/work
+PyQt5-sip==12.12.2
+python-dateutil @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_1751104122/work
+pytz @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pytz_1785077087/work
+PyWavelets==1.8.0
+roifile==2025.12.12
+scikit-image @ file:///Users/runner/miniforge3/conda-bld/scikit-image_1697028732939/work/dist/scikit_image-0.22.0-cp310-cp310-macosx_11_0_arm64.whl#sha256=8c98adc62e47134f0359a78876b96d3dceaa07d6ab9cfa3e6dd3f3f194abf747
+scipy @ file:///Users/runner/miniforge3/conda-bld/scipy-split_1716470291193/work/dist/scipy-1.13.1-cp310-cp310-macosx_11_0_arm64.whl#sha256=e266ac0ef3eca047e5fcfd9442fb75daf7ffab48415e72d704cb6ad0672a0c61
+sip @ file:///Users/runner/miniforge3/conda-bld/sip_1785711027716/work
+six @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_six_1753199211/work
+sympy==1.14.0
+tifffile @ file:///home/conda/feedstock_root/build_artifacts/tifffile_1716488387393/work
+toml @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_toml_1764486833/work
+tomli @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_tomli_1774492402/work
+torch==2.3.1
+torchvision==0.18.1
+tornado @ file:///Users/runner/miniforge3/conda-bld/tornado_1786226818188/work
+tqdm==4.70.1
+typing_extensions==4.16.0
+tzdata @ file:///home/conda/feedstock_root/build_artifacts/python-tzdata_1783704735836/work
+unicodedata2 @ file:///Users/runner/miniforge3/conda-bld/unicodedata2_1770909256956/work
